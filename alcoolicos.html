@@ -8,7 +8,7 @@
 </head>
 <body>
 
-<!-- Imagem do topo -->
+  <!-- Imagem do topo -->
   <div class="top-image">
     <img src="fundo de graos.png" alt="Grãos de café no topo" />
   </div>
@@ -23,23 +23,68 @@
     <a href="agua.html"><button>ÁGUA</button></a>
   </div>
 
-
-
+  <!-- CAFÉS GOURMET ALCOÓLICOS -->
   <main class="cardapio">
     <h2 class="titulo">CAFÉS &gt; GOURMET &gt; ALCOÓLICOS</h2>
     <div class="produtos">
-      <div class="produto"><img src="cafe de amarula morango.png" alt="Café de Amarula Morango"><p class="nome">Café de Amarula Morango</p><p class="preco">R$ 44,00</p></div>
-      <div class="produto"><img src="cafe de amarula cream.png" alt="Café de Amarula Cream"><p class="nome">Café de Amarula Cream</p><p class="preco">R$ 46,00</p></div>
-      <div class="produto"><img src="cafe de licor.png" alt="Café de Licor Baileys"><p class="nome">Café de Licor Baileys</p><p class="preco">R$ 50,00</p></div>
-      <div class="produto"><img src="cafe licor 43 de chocolate.png" alt="Café de Licor 43 de Chocolate"><p class="nome">Café de Licor 43 de Chocolate</p><p class="preco">R$ 48,00</p></div>
-      <div class="produto"><img src="cafe de licor 43.png" alt="Café de Licor 43"><p class="nome">Café de Licor 43</p><p class="preco">R$ 45,00</p></div>
-      <div class="produto"><img src="cafe jack daniels.png" alt="Café de Jack Daniels"><p class="nome">Café de Jack Daniels</p><p class="preco">R$ 40,00</p></div>
+
+      <div class="produto">
+        <img src="cafe de amarula morango.png" alt="Café de Amarula Morango">
+        <p class="nome">Café de Amarula Morango</p>
+        <p class="preco">R$ 44,00</p>
+        <button class="add-carrinho" data-nome="Café de Amarula Morango" data-preco="44.00">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="cafe de amarula cream.png" alt="Café de Amarula Cream">
+        <p class="nome">Café de Amarula Cream</p>
+        <p class="preco">R$ 46,00</p>
+        <button class="add-carrinho" data-nome="Café de Amarula Cream" data-preco="46.00">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="cafe de licor.png" alt="Café de Licor Baileys">
+        <p class="nome">Café de Licor Baileys</p>
+        <p class="preco">R$ 50,00</p>
+        <button class="add-carrinho" data-nome="Café de Licor Baileys" data-preco="50.00">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="cafe licor 43 de chocolate.png" alt="Café de Licor 43 de Chocolate">
+        <p class="nome">Café de Licor 43 de Chocolate</p>
+        <p class="preco">R$ 48,00</p>
+        <button class="add-carrinho" data-nome="Café de Licor 43 de Chocolate" data-preco="48.00">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="cafe de licor 43.png" alt="Café de Licor 43">
+        <p class="nome">Café de Licor 43</p>
+        <p class="preco">R$ 45,00</p>
+        <button class="add-carrinho" data-nome="Café de Licor 43" data-preco="45.00">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="cafe jack daniels.png" alt="Café de Jack Daniels">
+        <p class="nome">Café de Jack Daniels</p>
+        <p class="preco">R$ 40,00</p>
+        <button class="add-carrinho" data-nome="Café de Jack Daniels" data-preco="40.00">Adicionar ao Carrinho</button>
+      </div>
+
     </div>
   </main>
 
+  <!-- Carrinho flutuante -->
+  <div id="carrinho">
+    <h2>🛒 Carrinho</h2>
+    <ul id="lista-carrinho"></ul>
+    <p><strong>Total:</strong> R$ <span id="total">0.00</span></p>
+    <button id="finalizar">Finalizar Compra</button>
+  </div>
+
+  <!-- Script do carrinho -->
+  <script src="carrinho.js"></script>
   <footer>
     <p>&copy; 2025 UNIBUCKS. Todos os direitos reservados.</p>
   </footer>
-
 </body>
 </html>

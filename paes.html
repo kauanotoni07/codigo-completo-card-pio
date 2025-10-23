@@ -8,12 +8,11 @@
 </head>
 <body>
 
-<!-- Imagem do topo -->
   <div class="top-image">
     <img src="fundo de graos.png" alt="Grãos de café no topo" />
   </div>
 
-  <!-- Menu de Categorias -->
+ 
   <div class="menu">
     <a href="cafes.html"><button>CAFÉS</button></a>
     <a href="chas.html"><button>CHÁS</button></a>
@@ -23,20 +22,79 @@
     <a href="agua.html"><button>ÁGUA</button></a>
   </div>
 
-
+  <!-- PÃES -->
   <main class="cardapio">
     <h2 class="titulo">PÃES</h2>
     <div class="produtos">
-      <div class="produto"><img src="croisssant tradicional.png" alt="Croissant Tradicional"><p class="nome">Croissant Tradicional</p><p class="preco">R$ 12,00</p></div>
-      <div class="produto"><img src="croissant salame.png" alt="Croissant Salame"><p class="nome">Croissant Salame</p><p class="preco">R$ 20,00</p></div>
-      <div class="produto"><img src="croissant bacon.png" alt="Croissant Bacon"><p class="nome">Croissant Bacon</p><p class="preco">R$ 24,00</p></div>
-      <div class="produto"><img src="croissant peito de peru.png" alt="Croissant Peito de Peru"><p class="nome">Croissant Peito de Peru</p><p class="preco">R$ 28,00</p></div>
-      <div class="produto"><img src="pao de queijo cremoso.png" alt="Pão de Queijo Cremoso"><p class="nome">Pão de Queijo Cremoso</p><p class="preco">R$ 8,00</p></div>
-      <div class="produto"><img src="pao de alho.png" alt="Pão de Alho"><p class="nome">Pão de Alho</p><p class="preco">R$ 14,00</p></div>
-      <div class="produto"><img src="sanduiche de presunto e queijo.png" alt="Sanduíche Queijo e Presunto"><p class="nome">Sanduíche Queijo e Presunto</p><p class="preco">R$ 18,00</p></div>
-      <div class="produto"><img src="sanduiche queijo e bacon.png" alt="Sanduíche Queijo e Bacon"><p class="nome">Sanduíche Queijo e Bacon</p><p class="preco">R$ 23,00</p></div>
+
+      <div class="produto">
+        <img src="croisssant tradicional.png" alt="Croissant Tradicional">
+        <p class="nome">Croissant Tradicional</p>
+        <p class="preco">R$ 12,00</p>
+        <button class="add-carrinho" data-nome="Croissant Tradicional" data-preco="12.00">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="croissant salame.png" alt="Croissant Salame">
+        <p class="nome">Croissant Salame</p>
+        <p class="preco">R$ 20,00</p>
+        <button class="add-carrinho" data-nome="Croissant Salame" data-preco="20.00">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="croissant bacon.png" alt="Croissant Bacon">
+        <p class="nome">Croissant Bacon</p>
+        <p class="preco">R$ 24,00</p>
+        <button class="add-carrinho" data-nome="Croissant Bacon" data-preco="24.00">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="croissant peito de peru.png" alt="Croissant Peito de Peru">
+        <p class="nome">Croissant Peito de Peru</p>
+        <p class="preco">R$ 28,00</p>
+        <button class="add-carrinho" data-nome="Croissant Peito de Peru" data-preco="28.00">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="pao de queijo cremoso.png" alt="Pão de Queijo Cremoso">
+        <p class="nome">Pão de Queijo Cremoso</p>
+        <p class="preco">R$ 8,00</p>
+        <button class="add-carrinho" data-nome="Pão de Queijo Cremoso" data-preco="8.00">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="pao de alho.png" alt="Pão de Alho">
+        <p class="nome">Pão de Alho</p>
+        <p class="preco">R$ 14,00</p>
+        <button class="add-carrinho" data-nome="Pão de Alho" data-preco="14.00">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="sanduiche de presunto e queijo.png" alt="Sanduíche Queijo e Presunto">
+        <p class="nome">Sanduíche Queijo e Presunto</p>
+        <p class="preco">R$ 18,00</p>
+        <button class="add-carrinho" data-nome="Sanduíche Queijo e Presunto" data-preco="18.00">Adicionar ao Carrinho</button>
+      </div>
+
+      <div class="produto">
+        <img src="sanduiche queijo e bacon.png" alt="Sanduíche Queijo e Bacon">
+        <p class="nome">Sanduíche Queijo e Bacon</p>
+        <p class="preco">R$ 23,00</p>
+        <button class="add-carrinho" data-nome="Sanduíche Queijo e Bacon" data-preco="23.00">Adicionar ao Carrinho</button>
+      </div>
+
     </div>
   </main>
+
+  <div id="carrinho">
+    <h2>🛒 Carrinho</h2>
+    <ul id="lista-carrinho"></ul>
+    <p><strong>Total:</strong> R$ <span id="total">0.00</span></p>
+    <button id="finalizar">Finalizar Compra</button>
+  </div>
+
+
+  <script src="carrinho.js"></script>
 
   <footer>
     <p>&copy; 2025 UNIBUCKS. Todos os direitos reservados.</p>
